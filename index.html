@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SmartTutor — Shaxsiylashtirilgan ta'lim (Mobile-ready)</title>
+
+  <!-- Google font + Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Local stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar" role="banner">
+    <div class="brand" aria-label="SmartTutor">
+      <div class="logo" aria-hidden="true">ST</div>
+      <div class="brand-text">
+        SmartTutor
+        <div class="tagline small muted">Shaxsiylashtirilgan ta'lim — mobil ilova</div>
+      </div>
+    </div>
+
+    <nav role="navigation" aria-label="Asosiy menyu">
+      <div class="navlinks" id="navlinks">
+        <a href="#about">Haqida</a>
+        <a href="#problem">Muammo</a>
+        <a href="#solution">Yechim</a>
+        <a href="#team">Jamoa</a>
+        <a href="#roadmap">Roadmap</a>
+        <a class="cta-apply" href="#contact">Aloqa</a>
+      </div>
+
+      <button id="navToggle" class="nav-toggle" aria-label="Menyu"><i class="fa-solid fa-bars"></i></button>
+    </nav>
+  </header>
+
+  <section class="hero" role="region" aria-label="Bosh sahifa">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <h1>SmartTutor — har bir oʻquvchi uchun shaxsiy oʻquv yoʻli</h1>
+        <p>Android va iOS uchun moslangan mobil ilova. Oʻqituvchilar bilan hamkorlik, oflayn sinxronlash va real vaqtda moslashuv orqali ta'lim samaradorligini oshirishga qaratilgan yechim.</p>
+
+        <div class="hero-ctas">
+          <button class="btn btn-primary" id="getEarly">Loyihaga qiziqaman</button>
+          <a class="btn btn-outline" href="#contact">Bog'lanish</a>
+        </div>
+
+        <div class="status small muted">
+          Holat: <span class="pill">MVP 90% tayyor</span> • Mobil: Android &amp; iOS moslangan • Mahalliylashtirish: Oʻzbek tili va maktab kontenti
+        </div>
+      </div>
+
+      <aside class="hero-right" aria-label="Tez statistika">
+        <div class="stat-card">
+          <div class="card-title">Tez Faktlar</div>
+          <div class="stat-row">
+            <div class="stat-num">+8.5M</div>
+            <div class="stat-desc small muted">Potentsial ta'sir ko'rsatilgan o'quvchilar (reja)</div>
+          </div>
+          <div class="stat-row">
+            <div class="stat-num">Android &amp; iOS</div>
+            <div class="stat-desc small muted">Ilovalar uchun moslashuv amalga oshirilmoqda</div>
+          </div>
+          <div class="stat-row">
+            <div class="stat-num">MVP: 90%</div>
+            <div class="stat-desc small muted">Funktsional prototip — testlar o'tkazilmoqda</div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <main>
+    <!-- ABOUT -->
+    <section id="about" class="card" aria-labelledby="about-title">
+      <h2 id="about-title">SmartTutor haqida — nima uchun bu muhim</h2>
+      <div class="about-grid">
+        <div class="about-left">
+          <p>SmartTutor Oʻzbekiston maktablariga moslashtirilgan, o‘qituvchilar va talabalarni qo‘llab-quvvatlovchi interaktiv, shaxsiylashtirilgan ta'lim ilovasidir. Platforma o'quvchi darajasi va xatti-harakatlarini tahlil qilib avtomatik tarzda individual yo'nalishlar yaratadi, o'qituvchilarga esa aniq tahlillar va mashg'ulot tavsiyalarini beradi.</p>
+
+          <ul class="feature-list small muted">
+            <li><strong>Mahalliylashtirish:</strong> Oʻzbek tilida darslar, maktab standartlariga mos modul.</li>
+            <li><strong>Offline rejim:</strong> Uyda yoki internet past qamrovli hududlarda ishlay oladi.</li>
+            <li><strong>O'qituvchi paneli:</strong> sinf monitoringi, talaba progressi va tavsiyalar.</li>
+          </ul>
+        </div>
+
+        <aside class="about-right">
+          <div class="about-box">
+            <div class="small muted">Manba: Milliy va xalqaro ta'lim statistikasi kontekstida ishlab chiqilgan</div>
+            <div class="local-note">Mahalliy ma'lumotlar va maktab talablari asosida moslashtiriladi</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PROBLEM -->
+    <section id="problem" class="card" aria-labelledby="problem-title">
+      <h2 id="problem-title">Muammo — Oʻzbekiston kontekstida</h2>
+
+      <div class="problem-list">
+        <article class="problem-item">
+          <i class="fa-solid fa-circle-exclamation problem-icon"></i>
+          <div>
+            <h3>Ta'lim sifati va o'quv natijalari</h3>
+            <p class="small muted">Milliy tadqiqotlar va xalqaro hisobotlar maktab darajasidagi o'quv natijalarida yaxshilanish zarurligini ko'rsatadi — shu bois individual yondashuv talab qilinadi.</p>
+          </div>
+        </article>
+
+        <article class="problem-item">
+          <i class="fa-solid fa-chalkboard-user problem-icon"></i>
+          <div>
+            <h3>O'qituvchi resurslari cheklangan</h3>
+            <p class="small muted">O'qituvchilar har bir oʻquvchiga shaxsiy e'tibor bera olmaydi; texnologik yordam o'qituvchilarning samaradorligini oshiradi.</p>
+          </div>
+        </article>
+
+        <article class="problem-item">
+          <i class="fa-solid fa-signal problem-icon"></i>
+          <div>
+            <h3>Raqamli tayyorgarlik va internet qamrovi</h3>
+            <p class="small muted">Mobil va onlayn yechimlar potentsialga ega, ammo qamrov va o'qituvchilarni qo'llab-quvvatlash zarur. Offline sinxronlash muhim.</p>
+          </div>
+        </article>
+
+        <article class="problem-item">
+          <i class="fa-solid fa-user-shield problem-icon"></i>
+          <div>
+            <h3>Inklyuziya va maxsus ta'lim</h3>
+            <p class="small muted">Maxsus ehtiyojli oʻquvchilar uchun mos materiallar va moslashuv hali yetarli emas — platforma buni hisobga oladi.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SOLUTION -->
+    <section id="solution" class="card" aria-labelledby="solution-title">
+      <h2 id="solution-title">Yechim — SmartTutor qanday yordam beradi</h2>
+
+      <div class="solution-grid" role="list">
+        <div class="feature" role="listitem">
+          <i class="fa-solid fa-user-graduate feature-icon"></i>
+          <h4>Shaxsiylashtirilgan o'quv yo‘llari</h4>
+          <p class="small muted">Oʻquvchining ko'rsatkichlari va xatti-harakatlari asosida avtomatik tavsiyalar.</p>
+        </div>
+
+        <div class="feature" role="listitem">
+          <i class="fa-solid fa-chalkboard teacher-icon"></i>
+          <h4>O'qituvchi-dost panel</h4>
+          <p class="small muted">Sinfxona monitoringi, dars rejasi va individual mashg'ulot tavsiyalari.</p>
+        </div>
+
+        <div class="feature" role="listitem">
+          <i class="fa-solid fa-cloud-arrow-down offline-icon"></i>
+          <h4>Offline &amp; sinxronlash</h4>
+          <p class="small muted">Oflayn ishlash, keyin serverga sinxronlash — qamrov past hududlar uchun muhim.</p>
+        </div>
+
+        <div class="feature" role="listitem">
+          <i class="fa-solid fa-language local-icon"></i>
+          <h4>Mahalliy kontent</h4>
+          <p class="small muted">Oʻzbek maktab standartlariga mos darslar va baholash tizimi.</p>
+        </div>
+
+        <div class="feature" role="listitem">
+          <i class="fa-solid fa-chart-line analysis-icon"></i>
+          <h4>O'lchov va tahlil</h4>
+          <p class="small muted">Real vaqtli metrikalar — qiziqish, yodda saqlash va akademik oʻsish uchun ko'rsatkichlar.</p>
+        </div>
+
+        <div class="feature" role="listitem">
+          <i class="fa-solid fa-hands-helping support-icon"></i>
+          <h4>O'qituvchini qo'llab-quvvatlash</h4>
+          <p class="small muted">O'qituvchilarga mo'ljallangan training va qo'llanmalar — pilot saboqlari asosida.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section id="team" class="card" aria-labelledby="team-title">
+      <h2 id="team-title">Jamoa</h2>
+      <p class="small muted">Texnik, ta'lim mutaxassislari va product-dizaynerlardan iborat jamoa — mahalliy talablar va xalqaro standartlarni birlashtiradi.</p>
+
+      <div class="member">
+  <div class="avatar" aria-hidden="true">XX</div>
+  <div class="member-name">Xojimurod Xalimjonov</div>
+  <div class="small muted">Loyiha Rahbari / Product &amp; Biznes</div>
+  <div class="small" style="margin-top:8px">
+    <a href="https://t.me/Xojimurod_Xalimjonov" target="_blank" rel="noopener" style="color:var(--primary); text-decoration:none;">
+      <i class="fa-brands fa-telegram"></i> @Xojimurod_Xalimjonov
+    </a>
+  </div>
+  <div class="small muted" style="margin-top:6px">☎ +998 91 014 79 97</div>
+</div>
+
+
+    </section>
+
+    <!-- ROADMAP -->
+    <section id="roadmap" class="card" aria-labelledby="roadmap-title">
+      <h2 id="roadmap-title">Roadmap — asosiy bosqichlar va hozirgi holat</h2>
+
+      <div class="roadmap">
+        <div class="milestone">
+          <div class="milestone-left">
+            <div class="milestone-title">Tadqiqot &amp; Rejalashtirish</div>
+            <div class="small muted">Q1-Q2 2025 — yakunlandi</div>
+          </div>
+          <div class="milestone-right">
+            <div class="progress" aria-hidden="true"><i style="width:100%"></i></div>
+          </div>
+        </div>
+
+        <div class="milestone">
+          <div class="milestone-left">
+            <div class="milestone-title">Model va platforma rivojlantirish</div>
+            <div class="small muted">Q2-Q3 2025 — yakunlandi</div>
+          </div>
+          <div class="milestone-right">
+            <div class="progress" aria-hidden="true"><i style="width:100%"></i></div>
+          </div>
+        </div>
+
+        <div class="milestone">
+          <div class="milestone-left">
+            <div class="milestone-title">MVP ishlab chiqish</div>
+            <div class="small muted">Joriy holat: 90% tayyor</div>
+          </div>
+          <div class="milestone-right">
+            <div class="progress" aria-hidden="true"><i style="width:90%"></i></div>
+          </div>
+        </div>
+
+        <div class="milestone">
+          <div class="milestone-left">
+            <div class="milestone-title">Testlash va pilot (maktablarda sinov)</div>
+            <div class="small muted">Reja: 2026 — o'qituvchi training va pilot</div>
+          </div>
+          <div class="milestone-right">
+            <div class="progress" aria-hidden="true"><i style="width:10%"></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="card" aria-labelledby="contact-title">
+      <h2 id="contact-title">Bog'lanish</h2>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <i class="fa-solid fa-phone contact-icon"></i>
+          <div class="contact-title">Telefon</div>
+          <div class="small muted">+998 91 014 79 97</div>
+        </div>
+
+        <div class="contact-card">
+          <i class="fa-brands fa-telegram contact-icon"></i>
+          <div class="contact-title">Telegram</div>
+          <div><a href="https://t.me/Xojimurod_Xalimjonov" target="_blank" rel="noopener">t.me/Xojimurod_Xalimjonov</a></div>
+        </div>
+
+        <div class="contact-card">
+          <i class="fa-solid fa-envelope contact-icon"></i>
+          <div class="contact-title">Email</div>
+          <div class="small muted">xojimurodxalimjonov6@gmail.com
+</div>
+        </div>
+      </div>
+
+      <div class="small muted" style="margin-top:12px">Agar xohlasangiz, sahifaga kontakt shaklini (form) yoki pilot ro'yxatini qo'shib beraman.</div>
+    </section>
+
+    <!-- SOURCES -->
+    <section class="card">
+      <h3>Manbalar (asosiy)</h3>
+      <ul class="small muted">
+        <li>Respublika ta'lim statistikasi va xalqaro ta'lim tahlillari — milliy kontekst.</li>
+        <li>Pilot EdTech tadqiqotlari — o'qituvchi training va pilot natijalari.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-left">
+        <div class="footer-brand">SmartTutor</div>
+        <div class="small muted">Shaxsiylashtirilgan ta'lim — mobil ilova</div>
+      </div>
+
+      <div class="footer-right small muted">© <span id="year"></span> SmartTutor. Barcha huquqlar himoyalangan.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
